@@ -108,6 +108,12 @@ print("leaving_age:", leaving_age.shape)
 housing_clean = housing_clean.merge(leaving_age, on=["geo", "year"], how="outer")
 print("Merged table:", housing_clean.shape)
 
+os.makedirs("outputs", exist_ok=True)
+housing_clean[["geo", "year", "cost_burden", "cost_burden_poor", "hpi",
+               "youth_income_pps", "youth_income_nac", "income_index", "affordability"]
+              ].to_csv("outputs/2_housing.csv", index=False)
+print("Saved outputs/2_housing.csv")
+
 data_2024 = housing_clean[housing_clean["year"] == 2024]
 
 print("Correlation with leaving age (2024):")
