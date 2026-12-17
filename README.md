@@ -36,7 +36,7 @@ The value is always in `OBS_VALUE`. Before merging on `geo` and `TIME_PERIOD`, f
 | File | Filter columns and the values found in the file |
 |---|---|
 | 01 | sex: T (total), M, F |
-| 02 | age: Y15-29, Y15-24, Y18-24 and others · sex: T/M/F · rskpovth: TOTAL, A_60 (below the poverty line), B_60 (above it) |
+| 02 | age: Y15-29, Y15-24, Y18-24 and others · sex: T/M/F · rskpovth: TOTAL, B_60 (Below 60% of median income = at risk of poverty), A_60 (Above 60%) |
 | 03 | age: Y15-24, Y15-29 and others · sex: T/M/F · unit: PC_ACT (% of the labour force, the usual unemployment rate), PC_POP, THS_PER (thousands of people) |
 | 04 | age: Y18-34, Y25-34 and others · sex: T/M/F |
 | 05 | age: Y18-24, Y16-24 and others · sex: T/M/F · statinfo: MED_EI (median), MEAN_EI (mean) · unit: PPS (comparable across countries), EUR, NAC (national currency) |
