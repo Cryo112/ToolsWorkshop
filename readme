@@ -1,0 +1,37 @@
+Nazar : Who leaves late, and is it changing?
+Datasets: yth_demo_030 (age of leaving home), with ilc_lvps08 (% of 18–34s living with parents) as a cross-check
+
+Which countries have the oldest and youngest leaving ages?
+How has that changed from 2005 to 2025?
+Do women leave earlier than men everywhere?
+Charts: a ranked bar chart of countries, a line chart over time for 4–5 contrasting countries (e.g. Finland, Germany, Italy, Croatia), and a gender-gap chart
+Role: this person sets the scene that the other two explain.
+
+
+Person 2: Is it about housing costs?
+Datasets: ilc_lvho07a (housing cost burden for ages 15–29), prc_hpi_a (house price growth) and ilc_di03 (median income for ages 18–24)
+Questions:
+Do young people leave later where housing takes a bigger share of income?
+Did fast-rising house prices push the leaving age up?
+Charts: a scatter of leaving age against housing cost burden, and house price growth set against income growth over time
+Person 3: Is it about jobs?
+Datasets: une_rt_a (youth unemployment for ages 15–29, % of the labour force), with ilc_lvps08
+Questions:
+Do countries with high youth unemployment have later leaving ages?
+After the 2008 crisis and 2020, did the leaving age go up where unemployment jumped?
+Charts: a scatter of leaving age against youth unemployment, and two lines over time for one country (e.g. Spain): unemployment against leaving age
+The joint ending
+
+Each person brings one number: how strongly their factor goes with the leaving age (a correlation). Put the three side by side and answer: which explains more, housing or jobs? Person 1's ranking gives the context.
+
+Agree on these first, or the parts won't fit together
+Same cleaning rules: sex = total, the 28 countries that are in all six files, the same year range, and group codes (EU27_2020, EA21) left out of country charts.
+One person cleans yth_demo_030 and commits it as a shared file, so everyone uses identical outcome data.
+GitHub:
+Collaborators: add the other two under Settings > Collaborators in the repo, because it's private.
+Own files: each person works in their own file (e.g. 1_who_leaves_late.ipynb, 2_housing.ipynb, 3_jobs.ipynb), so pushes never clash.
+Pull first: always run git pull before git push.
+
+One check: your project rules say the main project allows no groups. I'm assuming this group of three is for the workshop task, not that individual project.
+
+Which direction are you taking yourself?
